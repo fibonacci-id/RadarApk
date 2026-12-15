@@ -1,7 +1,57 @@
 {
-  "last_updated": "",
+  "last_updated": "15 Dec 2026, 17:55 WIB",
   "game": {
-    "baru_rilis": [],
+    "baru_rilis": [
+      {
+        "app_id": "com.tencent.igfit",
+        "title": "PUBG MOBILE FLASH",
+        "developer": "Level Infinite",
+        "genre": "Aksi",
+        "score": "4.5 ★",
+        "icon": "https://play-lh.googleusercontent.com/4qaNVoTDU9SwTGFSOlENhnKWQ44dVmdu6N6cAgg6rgXkX0Em_4xqGbs0naQqhZz2HVsKUs1jABcWPC7ByBiGvA",
+        "summary": "PUBG MOBILE ASLI, KINI SECEPAT KILAT",
+        "playstore_url": "https://play.google.com/store/apps/details?id=com.tencent.igfit&hl=id&gl=id",
+        "detected_at": "15 Dec 2026, 17:55 WIB",
+        "released_date": "11 Nov 2026",
+        "open_beta": "Tidak diumumkan",
+        "closed_beta": "Tidak diumumkan",
+        "discord_url": "https://discord.gg/pubgmobile",
+        "facebook_url": "https://www.facebook.com/PUBGMOBILE",
+        "website_url": "https://www.pubgmobile.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/AynmyWdWpIau8GHx9Xlp7QN65_lNpNPPhGw5c0l4aLo-cUWxqFe9Zd0PIiYkL35n_qXuYkBmiosGSST3nQgj3g",
+            "thumbnail": "https://play-lh.googleusercontent.com/AynmyWdWpIau8GHx9Xlp7QN65_lNpNPPhGw5c0l4aLo-cUWxqFe9Zd0PIiYkL35n_qXuYkBmiosGSST3nQgj3g"
+          },
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/Nx8dYnQHGucwnWl6ETGDStXOPvYxMIBsxQyrhz-p7Ix-vK6woluA6Yo1LPl8lKU-jnuQmKsR3knnszYrs2uo",
+            "thumbnail": "https://play-lh.googleusercontent.com/Nx8dYnQHGucwnWl6ETGDStXOPvYxMIBsxQyrhz-p7Ix-vK6woluA6Yo1LPl8lKU-jnuQmKsR3knnszYrs2uo"
+          },
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/2EAFjFhdJq2ONUIe40oktU6_MNkeTYKzrf6SVD31DzkOezanj8zFVKP0i7BrQvS8GbTMFuTwfpZUiEDzxe_u",
+            "thumbnail": "https://play-lh.googleusercontent.com/2EAFjFhdJq2ONUIe40oktU6_MNkeTYKzrf6SVD31DzkOezanj8zFVKP0i7BrQvS8GbTMFuTwfpZUiEDzxe_u"
+          },
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/lrPcdczCQR9UjkkZVqv0gRUFz-0VrG6EhqNWaotbvgSq8RquyM8gDF-3RY_osxstXFQaEOKYQoMCsavyXL0Neg",
+            "thumbnail": "https://play-lh.googleusercontent.com/lrPcdczCQR9UjkkZVqv0gRUFz-0VrG6EhqNWaotbvgSq8RquyM8gDF-3RY_osxstXFQaEOKYQoMCsavyXL0Neg"
+          },
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/cxsNw_TpE9vdNSQjHn8PW5L9d2KbdTwNtOCX62DzEEFKAuuGuyy4wxRMgIvYmAQuxCrJd63UpDR4-uxrgZWcRA",
+            "thumbnail": "https://play-lh.googleusercontent.com/cxsNw_TpE9vdNSQjHn8PW5L9d2KbdTwNtOCX62DzEEFKAuuGuyy4wxRMgIvYmAQuxCrJd63UpDR4-uxrgZWcRA"
+          },
+          {
+            "type": "image",
+            "url": "https://play-lh.googleusercontent.com/xjPVmWdF55HkzguIDvnVeNIBIjYzyYNuGDgx5qRtsIcZ4j8i8ozZZMjszVtb8AMiuWm7RaUDecMVTidjskPpQQ",
+            "thumbnail": "https://play-lh.googleusercontent.com/xjPVmWdF55HkzguIDvnVeNIBIjYzyYNuGDgx5qRtsIcZ4j8i8ozZZMjszVtb8AMiuWm7RaUDecMVTidjskPpQQ"
+          }
+        ]
+      }
+    ],
     "pre_register": [],
     "early_access": []
   },
